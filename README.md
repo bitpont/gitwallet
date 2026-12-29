@@ -19,7 +19,7 @@
 
 </div>
 
----
+----
 
 **GitWallet** is a **non-custodial** multi-chain crypto wallet for Android. One secret phrase unlocks **14 blockchains** — your seed phrase and private keys are generated and stored **only on your device**, never on a server. No sign-up, no email, no KYC.
 
